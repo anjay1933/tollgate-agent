@@ -1,0 +1,1 @@
+{"description":"Budget tollgate for AI agents that pay for APIs: SERV Graph workflow + Kite x402 payment terms","engines":{"node":">=20"},"license":"MIT","name":"tollgate-agent","private":true,"scripts":{"demo":"node src/demo.js","start":"node src/server.js","test":"node --test"},"type":"module","version":"0.1.0"}

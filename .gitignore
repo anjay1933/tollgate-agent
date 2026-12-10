@@ -1,0 +1,4 @@
+node_modules/
+.openserv.json
+.env
+*.log
